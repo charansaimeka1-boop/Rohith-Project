@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BriefReady: turn a vague request into a clear brief</title>
+<meta name="description" content="Paste a client's project request. See what is confirmed, what is unclear and what to ask next.">
+<meta name="theme-color" content="#16307F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BriefReady: turn a vague request into a clear brief">
+<meta property="og:description" content="A brief that only repeats what the client said, and the questions to ask next.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231D3FA8'/><path d='M8 10h16M8 16h11' stroke='white' stroke-width='3' stroke-linecap='round'/><path d='M8 22h7' stroke='white' stroke-width='3' stroke-linecap='round' stroke-dasharray='.1 5.5'/></svg>">
+<link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a href="/" class="brand">
+    <svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#fff"/><path d="M8 10h16M8 16h11" stroke="#1D3FA8" stroke-width="3" stroke-linecap="round"/><path d="M8 22h7" stroke="#1D3FA8" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 5.5"/></svg>
+    <span>BriefReady</span>
+  </a>
+  <span class="tagline">Know what the client meant, before you quote.</span>
+  <button id="restart" class="plain" hidden>Start again</button>
+</header>
+<main id="app" tabindex="-1"><noscript>BriefReady needs JavaScript to run.</noscript></main>
+<div id="live" role="status" aria-live="polite"></div>
+<footer>
+  <p><svg class="lock" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 1a3.5 3.5 0 0 0-3.5 3.5V6H4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-.5V4.5A3.5 3.5 0 0 0 8 1Zm2 5H6V4.5a2 2 0 1 1 4 0V6Z"/></svg>Nothing is saved. Closing this tab clears everything.</p>
+  <p>Built by team amaravanimeka.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
